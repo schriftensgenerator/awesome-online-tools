@@ -4616,5 +4616,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "category": "Writing Tools",
+    "description": "Free German Unicode font generator: type text, pick a style, and copy cool fonts for Instagram, TikTok, WhatsApp and Discord.",
+    "featured": false,
+    "name": "Schriftensgenerator",
+    "pricing": "Free",
+    "url": "https://schriftensgenerator.de/"
   }
 ]
